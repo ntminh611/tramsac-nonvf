@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T15:30:55+00:00",
+ "generated_at": "2026-12-03T20:09:48+00:00",
  "source_counts": {
   "Đại lý Audi": 3,
   "Đại lý Geely": 2,
@@ -3370,7 +3370,7 @@
    "address": "67 Nguyễn Cừ, Phường Thảo Điền, TP. Thủ Đức, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": "0707 978 793",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -4999,7 +4999,7 @@
    "address": "125 Đường số 24A, Phường Bình Trị Đông B, Quận Bình Tân, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": "0972383338",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -7344,7 +7344,7 @@
    "address": "136A Tây Hòa, Phường Phước Long A, TP. Thủ Đức, TP. HCM, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": "0933740769",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -7428,7 +7428,7 @@
    "address": "14 Đường số 30, Phường Bình Trưng, TP. HCM, TP. Thủ Đức, Phường Bình Trưng Tây, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": "0962916357",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -7491,7 +7491,7 @@
    "address": "266/17/18 Nguyễn Văn Lượng, Phường 17, Quận Gò Vấp, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": null,
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -7533,7 +7533,7 @@
    "address": "03 Đường số 4 - Khu phố 17, Phường Bình Hưng Hòa A, Quận Bình Tân, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": "086211307",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -7575,7 +7575,7 @@
    "address": "026 Lô U Cư xá Thanh Đa, Phường 27, Quận Bình Thạnh, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": null,
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -7785,7 +7785,7 @@
    "address": "42/68 Ung Văn Khiêm, Phường 25, Quận Bình Thạnh, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": "0909264266",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -7848,7 +7848,7 @@
    "address": "31A Đàm Thận Huy, Phường Phú Thọ Hòa, Quận Tân Phú, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": "0903672692",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -8646,7 +8646,7 @@
    "address": "63/6 Đường 783 Tạ Quang Bửu, Phường 4, Quận 8, TP.HCM, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": "0865583295",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -8772,7 +8772,7 @@
    "address": "307 Đường số 8, Phường 11, Quận Gò Vấp, TP. HCM, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": "0908661767",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -8877,7 +8877,7 @@
    "address": "Số 3 Đường số 4, Phường Bình Hưng Hòa A, Quận Bình Tân, TP. Hồ Chí Minh.",
    "province": "TP. Hồ Chí Minh",
    "phone": "0386311207",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -9614,7 +9614,7 @@
    "address": "71/5 Nguyễn Thị Minh Khai, Phường Phú Hòa, TP. Thủ Dầu Một, Tỉnh Bình Dương, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": null,
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": "kW - 22kW",
    "connector": "AC",
    "vehicle_types": [
@@ -9635,7 +9635,7 @@
    "address": "Đường Cao Thắng, Phường Hòa Phú, TP. Thủ Dầu Một, Tỉnh Bình Dương, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": null,
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": "kW - 22kW",
    "connector": "AC",
    "vehicle_types": [
@@ -9657,7 +9657,7 @@
    "address": "275 Quốc lộ 51, Phường Kim Dinh, TP. Bà Rịa, Tỉnh Bà Rịa - Vũng Tàu, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": null,
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": "kW - 22kW",
    "connector": "AC",
    "vehicle_types": [
@@ -9678,7 +9678,7 @@
    "address": "Đường Ven Biển Lộc An - Bình Châu, Xã Phước Thuận, Huyện Xuyên Mộc, Tỉnh Bà Rịa - Vũng Tàu, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": "0908925098",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": "180kW",
    "connector": "Fast DC",
    "vehicle_types": [
@@ -9742,7 +9742,7 @@
    "address": "12 Nguyễn Văn Bảo, Phường 4, Quận Gò Vấp, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": null,
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": "kW - 22kW",
    "connector": "AC",
    "vehicle_types": [
@@ -10918,7 +10918,7 @@
    "address": "245 Nguyễn Duy Trinh, Phường Bình Trưng Tây, TP. Thủ Đức, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": "0939 305 458",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -11275,7 +11275,7 @@
    "address": "111/3 Phạm Văn Chiêu, Phường 14, Quận Gò Vấp, TP. Hồ Chí Minh.",
    "province": "TP. Hồ Chí Minh",
    "phone": null,
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -13042,7 +13042,7 @@
    "address": "Quốc lộ 1A - Thôn Riễu, Xã Dĩnh Trì, TP. Bắc Giang, Tỉnh Bắc Giang, Tỉnh Bắc Ninh",
    "province": "Tỉnh Bắc Ninh",
    "phone": "0566982982",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": "120kW",
    "connector": "Fast DC",
    "vehicle_types": [
@@ -15752,7 +15752,7 @@
    "address": "107 Hồ Xuân Hương, Phường Mũi Né, TP. Phan Thiết, Tỉnh Bình Thuận, Tỉnh Lâm Đồng",
    "province": "Tỉnh Lâm Đồng",
    "phone": null,
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": "kW - 22kW",
    "connector": "AC",
    "vehicle_types": [
@@ -15815,7 +15815,7 @@
    "address": "19 Phan Như Thạch, Phường 1, TP.Đà Lạt, Tỉnh Lâm Đồng",
    "province": "Tỉnh Lâm Đồng",
    "phone": "0263 3836 768",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -16340,7 +16340,7 @@
    "address": "25 Phan Như Thạch, Phường 1, TP.Đà Lạt, Tỉnh Lâm Đồng",
    "province": "Tỉnh Lâm Đồng",
    "phone": "0337 386 851",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -17264,7 +17264,7 @@
    "address": "Đường Hùng Lý, Xã Chính Lý, Huyện Lý Nhân, Tỉnh Hà Nam, Tỉnh Ninh Bình",
    "province": "Tỉnh Ninh Bình",
    "phone": "0349344344",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": "30kW - 7kW",
    "connector": "AC, DC",
    "vehicle_types": [
@@ -18041,7 +18041,7 @@
    "address": "261 Nguyễn Văn Cừ, Phường Mạo Khê, Thị xã Đông Triều, Tỉnh Quảng Ninh",
    "province": "Tỉnh Quảng Ninh",
    "phone": null,
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": "30kW",
    "connector": "DC",
    "vehicle_types": [
@@ -19322,7 +19322,7 @@
    "address": "Lộ Cơ Khí (ĐT884) - Ấp 2, Xã Sơn Đông, TP. Bến Tre, Tỉnh Bến Tre, Tỉnh Vĩnh Long",
    "province": "Tỉnh Vĩnh Long",
    "phone": "0977 649 650",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -20016,7 +20016,7 @@
    "address": "77/2 Đồng Khởi, Phường Tam Hòa, TP. Biên Hòa, Tỉnh Đồng Nai",
    "province": "Tỉnh Đồng Nai",
    "phone": "0943563239",
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
