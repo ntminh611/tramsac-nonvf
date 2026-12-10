@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T04:07:09+00:00",
+ "generated_at": "2026-12-10T08:09:00+00:00",
  "source_counts": {
   "Đại lý Audi": 3,
   "Đại lý Geely": 2,
@@ -10813,7 +10813,7 @@
    "address": "101 Nguyễn Cao, Phường Tân Phong, Quận 7, TP. Hồ Chí Minh",
    "province": "TP. Hồ Chí Minh",
    "phone": null,
-   "hours": "Mở cửa",
+   "hours": "Đóng cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
