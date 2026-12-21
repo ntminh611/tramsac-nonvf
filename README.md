@@ -1,5 +1,7 @@
 # Trạm sạc non-VinFast 🔌
 
+[![On GitHub's Eye View](https://img.shields.io/badge/on-GitHub's_Eye_View-39d0ff)](https://johnnythetank.github.io/githubs-eye-view/#layers=vietnam-ev-chargers)
+
 Ứng dụng Flutter hiển thị các trạm sạc xe điện **không phải VinFast** trên bản đồ
 Việt Nam: trạm sạc công cộng (cà phê, chung cư, cao tốc, các mạng EBOOST, EVPay,
 EV ONE, EverCharge, SolarEV…) và các **showroom/đại lý** Audi, Ford, Geely, BYD có
