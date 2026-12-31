@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T00:10:31+00:00",
+ "generated_at": "2026-12-31T00:24:17+00:00",
  "source_counts": {
   "Đại lý Audi": 3,
   "Đại lý Geely": 2,
@@ -12790,7 +12790,7 @@
    "address": "Đường Liên xã Vĩnh Phú, Xã Vĩnh Phú, Huyện Thoại Sơn, Tỉnh An Giang",
    "province": "Tỉnh An Giang",
    "phone": null,
-   "hours": "Đóng cửa",
+   "hours": "Mở cửa",
    "power_kw": null,
    "connector": null,
    "vehicle_types": [
@@ -19154,7 +19154,7 @@
    "address": "Đường 3 Tháng 2 - Khóm Tân Thuận, Thị trấn Tân Quới, Huyện Bình Tân, Tỉnh Vĩnh Long",
    "province": "Tỉnh Vĩnh Long",
    "phone": null,
-   "hours": "Đóng cửa",
+   "hours": "Mở cửa",
    "power_kw": "kW - 7kW",
    "connector": "AC",
    "vehicle_types": [
